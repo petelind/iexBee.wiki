@@ -1,6 +1,6 @@
 Recommended reading:
 
-##DynamoDB:
+## DynamoDB:
 
 **1. How do I serialize data to store in the document storage?**
 https://realpython.com/python-json/#serializing-json
