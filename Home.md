@@ -2,7 +2,7 @@ Recommended reading:
 
 ## DynamoDB:
 
-**1. How do I serialize data to store in the document storage?** &nbsp
+**1. How do I serialize data to store in the document storage?** \
 https://realpython.com/python-json/#serializing-json
 **2. How do I store data in the Dynamo?**. 
 https://boto3.amazonaws.com/v1/documentation/api/latest/guide/dynamodb.html
