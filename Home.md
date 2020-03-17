@@ -27,8 +27,8 @@ https://docs.aws.amazon.com/lambda/latest/dg/python-logging.html
 https://stackify.com/what-is-structured-logging-and-why-developers-need-it/ \
 **2. Intro into python logging:** \
 https://realpython.com/python-logging/ \
-**3. Intro into CloudWatch query language:** \ 
+**3. Intro into CloudWatch query language:** 
 https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax.html \
-**4. Measuring running time:** \ 
+**4. Measuring running time:**  
 https://realpython.com/python-timer/
 
