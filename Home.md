@@ -22,6 +22,7 @@ https://medium.com/@adhorn/getting-started-with-aws-lambda-layers-for-python-6e1
 **4. How do I monitor the function?** \
 https://docs.aws.amazon.com/lambda/latest/dg/python-logging.html
 
+***
 ## Logging
 **1. Intro into structured logging:** \
 https://stackify.com/what-is-structured-logging-and-why-developers-need-it/ \
@@ -31,4 +32,6 @@ https://realpython.com/python-logging/ \
 https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax.html \
 **4. Measuring running time:**  
 https://realpython.com/python-timer/
-
+***
+## SAM
+1. How do I package my lambda & resources with SAM?  \ https://alexharv074.github.io/2019/03/02/introduction-to-sam-part-i-using-the-sam-cli.html
